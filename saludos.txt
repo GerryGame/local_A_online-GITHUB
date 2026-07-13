@@ -1,0 +1,3 @@
+Saludos a todos los que se han dado de ver mi github, este primer archivo es la configuración 
+inicial para verificar que esta corriendo al 100%, por lo que
+se han hecho diversos commits para su corrección y validación.
